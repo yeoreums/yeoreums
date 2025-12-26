@@ -29,6 +29,7 @@ I build **reliable, reproducible data pipelines** and document the full data eng
 
 | Project | Key Features | Tech Stack | Link |
 |:---|:---|:---|:---|
+| **Upbit Real-Time & Batch Data Pipeline (Ongoing)** | • Real-Time Ingestion: Crypto trade, ticker, and candle data via WebSocket streaming<br>• Reliability Focus: Diagnosed consumer downtime and migrated to systemd-managed service for auto-restart and stability<br>• Analytics Layer: Batch aggregation and anomaly-ready Gold tables for downstream dashboards | `Python` `Kafka` `Airflow` `dbt` `GCP` `AWS` `Snowflake` | [View Repository](https://github.com/DE7-team6-final/upbit-data-pipeline) |
 | **Economic Data Pipeline** | • **Team Scope:** Ingested NASDAQ/S&P 500/Crypto data via Airflow to Snowflake<br>• **My Enhancement:** Implemented local **dbt** layer for transformations & **Slack** alerts for data volatility | `Airflow` `Snowflake` `Python` `dbt (Local)` | [View Repository](https://github.com/DE7-Team8-8bit/economy-etl) |
 | **KMA Data Viz** | • **Historical Analytics:** Weather/Air quality data batch processing<br>• **Data Lake:** S3 raw data staging → Snowflake Warehouse<br>• **Viz:** Interactive Preset dashboard | `Python` `AWS S3` `Snowflake` `Preset` | [View Repository](https://github.com/DE7-2nd/KMA-Data-Viz) |
 
