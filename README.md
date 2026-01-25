@@ -37,7 +37,8 @@ I build data pipelines with a focus on **failure recovery**, **observability**, 
 [**[View Repository]**](https://github.com/DE7-Team8-8bit/economy-etl)
 
 * **The Engineering:** Ingested NASDAQ, S&P 500, and crypto data via Airflow.
-* **The Quality:** Implemented **dbt tests** to block bad data and added **Slack alerts** to surface abnormal volatility immediately.
+* **The Quality:** Implemented dbt tests for data validation and designed Slack-based alerting for data anomalies.
+
 
 **Stack:** Python, Airflow, dbt, Snowflake, Slack API.
 
